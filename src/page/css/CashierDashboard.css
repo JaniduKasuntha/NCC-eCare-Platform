@@ -1,0 +1,850 @@
+/* fonts loaded via public/index.html — Inter + Material Symbols Outlined */
+
+/*
+  Color theme — 60 / 30 / 10 rule
+  60%  #F1F5F9 page bg  +  #FFFFFF surfaces      (neutral base)
+  30%  #1E3A5F navy     →  nav, headers, accents  (brand)
+  10%  #2563EB blue     →  CTAs, active states    (accent)
+*/
+
+/* ── Base ── */
+.cashier-page-wrapper {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    min-height: 100vh;
+    background-color: #F1F5F9;
+    color: #0F172A;
+}
+
+.material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 20px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-feature-settings: 'liga';
+    font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+}
+
+/* ── NavBar ── */
+.cashier-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    height: 60px;
+    background: #FFFFFF;
+    border-bottom: 1px solid #E2E8F0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.cashier-navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cashier-logo-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    overflow: hidden;
+    background: transparent;
+}
+
+.cashier-logo-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.cashier-brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.25;
+}
+
+.cashier-brand-text .brand-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1E3A5F;
+}
+
+.cashier-brand-text .brand-tagline {
+    font-size: 11px;
+    color: #94A3B8;
+}
+
+.cashier-navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cashier-nav-btn {
+    padding: 7px 14px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid transparent;
+    font-family: 'Inter', sans-serif;
+}
+
+.cashier-nav-btn .material-symbols-outlined {
+    font-size: 17px;
+}
+
+.cashier-nav-btn.btn-back {
+    background: #1E3A5F;
+    color: white;
+    border-color: #1E3A5F;
+}
+
+.cashier-nav-btn.btn-back:hover {
+    background: #2D4E7A;
+    border-color: #2D4E7A;
+}
+
+.cashier-nav-btn.btn-logout {
+    background: #1E3A5F;
+    color: white;
+    border-color: #1E3A5F;
+}
+
+.cashier-nav-btn.btn-logout:hover {
+    background: #2D4E7A;
+    border-color: #2D4E7A;
+}
+
+.cashier-staff-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    background: #F1F5F9;
+    border-radius: 6px;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.cashier-staff-badge .material-symbols-outlined {
+    font-size: 16px;
+    color: #1E3A5F;
+}
+
+/* ── Main Content ── */
+.cashier-main-content {
+    padding: 32px 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ── Hero ── */
+.cashier-hero {
+    background: #1E3A5F;
+    padding: 32px 40px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    position: relative;
+    overflow: hidden;
+}
+
+.cashier-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.cashier-hero h1 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 6px;
+    color: #FFFFFF;
+    letter-spacing: -0.2px;
+}
+
+.cashier-hero p {
+    font-size: 13px;
+    color: #93C5FD;
+    margin: 0;
+}
+
+.cashier-hero .bg-circles {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.cashier-hero .circle {
+    position: absolute;
+    border-radius: 50%;
+}
+
+.cashier-hero .circle-1 {
+    width: 220px;
+    height: 220px;
+    background: rgba(255, 255, 255, 0.04);
+    top: -60px;
+    right: 80px;
+}
+
+.cashier-hero .circle-2 {
+    width: 150px;
+    height: 150px;
+    background: rgba(255, 255, 255, 0.03);
+    bottom: -40px;
+    right: -20px;
+}
+
+/* ── Stats Row ── */
+.cashier-stats-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.cashier-stat-card {
+    background: #FFFFFF;
+    padding: 18px 22px;
+    border-radius: 10px;
+    border: 1px solid #E2E8F0;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.cashier-stat-card .stat-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    background: #EFF6FF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.cashier-stat-card .stat-icon .material-symbols-outlined {
+    font-size: 20px;
+    color: #2563EB;
+}
+
+.cashier-stat-card .stat-info p {
+    margin: 0;
+    font-size: 11px;
+    font-weight: 500;
+    color: #94A3B8;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.cashier-stat-card .stat-info h3 {
+    margin: 4px 0 0;
+    font-size: 22px;
+    font-weight: 600;
+    color: #0F172A;
+    line-height: 1;
+}
+
+/* ── Payment Table Section ── */
+.cashier-table-section {
+    background: #FFFFFF;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    padding: 28px 32px;
+}
+
+.cashier-table-section h2 {
+    color: #0F172A;
+    margin: 0 0 20px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* ── Toolbar ── */
+.cashier-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.cashier-search-container {
+    position: relative;
+    flex: 1;
+    min-width: 280px;
+}
+
+.cashier-search-container .material-symbols-outlined {
+    position: absolute;
+    left: 11px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 17px;
+    color: #94A3B8;
+    pointer-events: none;
+}
+
+.cashier-search-box {
+    width: 100%;
+    padding: 9px 14px 9px 36px;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    font-size: 13px;
+    outline: none;
+    font-family: 'Inter', sans-serif;
+    color: #0F172A;
+    background: #F8FAFC;
+    transition: border-color 0.15s, background 0.15s;
+    box-sizing: border-box;
+}
+
+.cashier-search-box:focus {
+    border-color: #2563EB;
+    background: white;
+}
+
+.cashier-toolbar-btn {
+    padding: 9px 14px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.15s;
+    white-space: nowrap;
+    font-family: 'Inter', sans-serif;
+}
+
+.cashier-toolbar-btn .material-symbols-outlined {
+    font-size: 16px;
+}
+
+.cashier-toolbar-btn.delete-old {
+    background: #FEF2F2;
+    color: #B91C1C;
+    border: 1px solid #FECACA;
+}
+
+.cashier-toolbar-btn.delete-old:hover {
+    background: #FEE2E2;
+}
+
+.cashier-toolbar-btn.refund-requests {
+    background: #EEF2FF;
+    color: #3730A3;
+    border: 1px solid #C7D2FE;
+}
+
+.cashier-toolbar-btn.refund-requests:hover {
+    background: #E0E7FF;
+}
+
+.cashier-toolbar-btn.delete-sandbox {
+    background: #F8FAFC;
+    color: #475569;
+    border: 1px solid #E2E8F0;
+}
+
+.cashier-toolbar-btn.delete-sandbox:hover {
+    background: #F1F5F9;
+}
+
+/* ── Filter Tabs ── */
+.cashier-filter-tabs {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.cashier-filter-tab {
+    padding: 6px 14px;
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    background: white;
+    color: #64748B;
+    transition: all 0.15s;
+    font-family: 'Inter', sans-serif;
+}
+
+.cashier-filter-tab:hover {
+    border-color: #CBD5E1;
+    color: #1E293B;
+}
+
+.cashier-filter-tab.active {
+    background: #1E3A5F;
+    color: white;
+    border-color: #1E3A5F;
+}
+
+/* ── Table meta line ── */
+.cashier-table-meta {
+    display: flex;
+    justify-content: flex-end;
+    margin: 6px 2px 10px;
+    color: #64748B;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.cashier-table-meta strong {
+    color: #0F172A;
+    font-weight: 700;
+}
+
+/* ── Table ── */
+.cashier-table-wrapper {
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #E2E8F0;
+}
+
+.cashier-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cashier-table thead {
+    background: #1E3A5F;
+}
+
+.cashier-table thead th {
+    padding: 11px 16px;
+    text-align: left;
+    color: #93C5FD;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    font-weight: 500;
+}
+
+.cashier-table tbody tr {
+    border-bottom: 1px solid #F1F5F9;
+    transition: background 0.1s;
+}
+
+.cashier-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.cashier-table tbody tr:hover {
+    background: #F8FAFC;
+}
+
+.cashier-patient-cell {
+    cursor: pointer;
+}
+
+.cashier-patient-cell:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.cashier-patient-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 6px 0 18px;
+}
+
+.cashier-patient-details-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 12px;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    background: #F8FAFC;
+    align-items: center;
+}
+
+.cashier-patient-details-row .label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748B;
+    min-width: 56px;
+}
+
+.cashier-patient-details-row .value {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0F172A;
+    text-align: right;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.cashier-copy-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+    padding: 7px 10px;
+    background: #FFFFFF;
+    color: #0F172A;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    max-width: 320px;
+}
+
+.cashier-copy-btn:hover {
+    background: #F1F5F9;
+}
+
+.cashier-table tbody td {
+    padding: 12px 16px;
+    font-size: 13px;
+    color: #334155;
+    vertical-align: middle;
+}
+
+/* ── Status Badges ── */
+.status-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.status-badge.success {
+    background: #DCFCE7;
+    color: #15803D;
+}
+
+.status-badge.pending {
+    background: #FEF9C3;
+    color: #854D0E;
+}
+
+.status-badge.refunded {
+    background: #F1F5F9;
+    color: #475569;
+}
+
+.status-badge.failed {
+    background: #FEE2E2;
+    color: #B91C1C;
+}
+
+.status-badge.canceled {
+    background: #F1F5F9;
+    color: #64748B;
+}
+
+.status-badge.chargedback {
+    background: #FEE2E2;
+    color: #991B1B;
+}
+
+.sandbox-tag {
+    display: inline-block;
+    margin-left: 6px;
+    background: #FEF9C3;
+    color: #92400E;
+    font-size: 9px;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+}
+
+/* ── Table Action Buttons ── */
+.table-refund-btn,
+.table-success-btn,
+.table-failed-btn {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    transition: background 0.15s;
+}
+
+.table-refund-btn {
+    background: #F1F5F9;
+    color: #1E3A5F;
+    border: 1px solid #CBD5E1;
+}
+
+.table-refund-btn:hover:not(:disabled) {
+    background: #E2E8F0;
+}
+
+.table-success-btn {
+    background: #DCFCE7;
+    color: #15803D;
+}
+
+.table-success-btn:hover {
+    background: #BBF7D0;
+}
+
+.table-failed-btn {
+    background: #F1F5F9;
+    color: #64748B;
+}
+
+.table-failed-btn:hover {
+    background: #E2E8F0;
+}
+
+/* ── Empty State ── */
+.cashier-empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #94A3B8;
+}
+
+.cashier-empty-state .material-symbols-outlined {
+    font-size: 40px;
+    color: #CBD5E1;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.cashier-empty-state h3 {
+    margin: 0 0 6px;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.cashier-empty-state p {
+    margin: 0;
+    font-size: 13px;
+}
+
+/* ── Pagination ── */
+.cashier-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 14px;
+    padding-top: 10px;
+}
+
+.cashier-page-btn {
+    min-width: 34px;
+    height: 34px;
+    padding: 0 10px;
+    border-radius: 8px;
+    border: 1px solid #E2E8F0;
+    background: #FFFFFF;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+    font-family: 'Inter', sans-serif;
+}
+
+.cashier-page-btn:hover:not(:disabled) {
+    background: #F8FAFC;
+    border-color: #CBD5E1;
+}
+
+.cashier-page-btn.active {
+    background: #1E3A5F;
+    border-color: #1E3A5F;
+    color: #FFFFFF;
+}
+
+.cashier-page-btn.nav {
+    padding: 0 8px;
+    color: #1E3A5F;
+}
+
+.cashier-page-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.cashier-page-ellipsis {
+    padding: 0 6px;
+    color: #94A3B8;
+    font-weight: 600;
+    user-select: none;
+}
+
+/* ── Modal ── */
+.cashier-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    animation: modalFadeIn 0.15s ease;
+}
+
+.cashier-modal {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 420px;
+    width: 90%;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+}
+
+.cashier-modal h3 {
+    margin: 0 0 10px;
+    color: #0F172A;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.cashier-modal p {
+    margin: 0 0 24px;
+    color: #64748B;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.cashier-modal .modal-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+}
+
+.modal-btn {
+    padding: 8px 18px;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    transition: background 0.15s;
+}
+
+.modal-btn.cancel {
+    background: #F1F5F9;
+    color: #475569;
+}
+
+.modal-btn.cancel:hover {
+    background: #E2E8F0;
+}
+
+.modal-btn.confirm-primary {
+    background: #1E3A5F;
+    color: white;
+}
+
+.modal-btn.confirm-primary:hover {
+    background: #2D4E7A;
+}
+
+.modal-btn.confirm-danger {
+    background: #B91C1C;
+    color: white;
+}
+
+.modal-btn.confirm-danger:hover {
+    background: #991B1B;
+}
+
+/* ── Toast ── */
+.cashier-toast {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background: #0F172A;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.18);
+    z-index: 2100;
+    animation: toastSlideIn 0.2s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+@keyframes modalFadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+@keyframes toastSlideIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0);   }
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+    .cashier-navbar {
+        padding: 12px 20px;
+        height: auto;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .cashier-navbar-actions {
+        width: 100%;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+    }
+
+    .cashier-main-content { padding: 20px; }
+    .cashier-hero { padding: 24px 28px; }
+    .cashier-table-section { padding: 20px; }
+    .cashier-stats-row { grid-template-columns: repeat(2, 1fr); }
+
+    .cashier-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cashier-search-container { min-width: unset; }
+    .cashier-table-wrapper { overflow-x: auto; }
+    .cashier-table { min-width: 700px; }
+}
+
+@media (max-width: 520px) {
+    .cashier-stats-row { grid-template-columns: 1fr; }
+}

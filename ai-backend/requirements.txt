@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+mysql-connector-python
+easyocr
+opencv-python-headless
+python-multipart
+requests
+joblib
+xgboost
+scikit-learn
+google-genai
+pymupdf

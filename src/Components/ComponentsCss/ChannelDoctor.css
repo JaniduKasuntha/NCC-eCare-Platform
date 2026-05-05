@@ -1,0 +1,413 @@
+/* fonts via public/index.html */
+
+.channel-doctor-container {
+    padding: 20px;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    font-family: 'Inter', sans-serif;
+}
+
+.search-section {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 32px;
+}
+
+/* ── Results ── */
+.doctor-results {
+    background: #FFFFFF;
+    padding: 24px 28px;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+}
+
+.results-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #0F172A;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.results-title::before {
+    content: '';
+    width: 3px;
+    height: 16px;
+    background: #1E3A5F;
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+.no-results,
+.search-error {
+    font-size: 13px;
+    color: #64748B;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.search-error {
+    color: #B91C1C;
+}
+
+/* ── Doctor Cards Grid ── */
+.doctor-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+/* ── Doctor Card ── */
+.doctor-card {
+    background: #FFFFFF;
+    border-radius: 10px;
+    border: 1px solid #E2E8F0;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.doctor-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.doctor-card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: #F8FAFC;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.doctor-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    background: #1E3A5F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.doctor-avatar .material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    direction: ltr;
+    -webkit-font-feature-settings: 'liga';
+    font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.doctor-header-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.doctor-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0F172A;
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.doctor-specialization {
+    font-size: 11px;
+    color: #2563EB;
+    background: #EFF6FF;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.doctor-card-body {
+    padding: 14px 16px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.doctor-detail {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #64748B;
+    font-size: 12px;
+}
+
+.doctor-detail .material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 15px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    direction: ltr;
+    -webkit-font-feature-settings: 'liga';
+    font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+    color: #94A3B8;
+    flex-shrink: 0;
+}
+
+.doctor-card-footer {
+    padding: 12px 16px;
+    background: #F8FAFC;
+    border-top: 1px solid #F1F5F9;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.view-info-btn,
+.book-now-btn {
+    padding: 8px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+    text-align: center;
+    border: none;
+}
+
+.view-info-btn {
+    background: #FFFFFF;
+    color: #1E3A5F;
+    border: 1px solid #CBD5E1;
+}
+
+.view-info-btn:hover {
+    background: #F1F5F9;
+}
+
+.book-now-btn {
+    background: #2563EB;
+    color: white;
+}
+
+.book-now-btn:hover {
+    background: #1D4ED8;
+}
+
+/* ── Modal ── */
+.doctor-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    animation: fadeIn 0.15s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+.doctor-modal-content {
+    background: white;
+    width: 90%;
+    max-width: 480px;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+    animation: slideUp 0.2s ease;
+}
+
+@keyframes slideUp {
+    from { transform: translateY(12px); opacity: 0; }
+    to   { transform: translateY(0);    opacity: 1; }
+}
+
+.modal-header {
+    padding: 18px 20px;
+    background: #F8FAFC;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.modal-header h3 {
+    margin: 0;
+    color: #0F172A;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.close-modal-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 2px;
+    display: flex;
+    align-items: center;
+    color: #94A3B8;
+    transition: color 0.15s;
+}
+
+.close-modal-btn .material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 20px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    direction: ltr;
+    -webkit-font-feature-settings: 'liga';
+    font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+}
+
+.close-modal-btn:hover {
+    color: #B91C1C;
+}
+
+.modal-body {
+    padding: 24px;
+    display: flex;
+    gap: 20px;
+}
+
+.modal-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    background: #1E3A5F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.modal-avatar .material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 40px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    direction: ltr;
+    -webkit-font-feature-settings: 'liga';
+    font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.modal-info {
+    flex: 1;
+}
+
+.modal-doctor-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #0F172A;
+    margin: 0 0 6px;
+}
+
+.modal-doctor-spec {
+    display: inline-block;
+    background: #EFF6FF;
+    color: #2563EB;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-weight: 500;
+    font-size: 11px;
+    margin-bottom: 16px;
+}
+
+.modal-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.modal-detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.modal-detail-item strong {
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #94A3B8;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+}
+
+.modal-detail-item span {
+    color: #334155;
+    font-weight: 500;
+    font-size: 13px;
+}
+
+.modal-footer {
+    padding: 16px 20px;
+    background: #F8FAFC;
+    border-top: 1px solid #F1F5F9;
+}
+
+.modal-book-btn {
+    width: 100%;
+    padding: 11px;
+    background: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.modal-book-btn:hover {
+    background: #1D4ED8;
+}
+
+/* ── Responsive ── */
+@media (max-width: 992px) {
+    .doctor-cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+    .doctor-cards { grid-template-columns: 1fr; }
+    .modal-body { flex-direction: column; align-items: center; text-align: center; padding: 20px; }
+}

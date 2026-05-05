@@ -1,0 +1,744 @@
+/* fonts loaded via public/index.html */
+
+/*
+  60-30-10
+  60%  #F1F5F9 / #FFFFFF  — page bg, cards
+  30%  #1E3A5F navy        — hero bg, AI cards, footer, doctor avatar
+  10%  #2563EB blue        — CTAs, tags, highlights
+*/
+
+.material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 20px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    direction: ltr;
+    -webkit-font-feature-settings: 'liga';
+    font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+}
+
+/* ── Page ── */
+.ecare-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #F1F5F9;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #0F172A;
+}
+
+.ecare-main {
+    flex: 1;
+}
+
+/* ── Hero ── */
+.ecare-hero {
+    background: #1E3A5F;
+    padding: 56px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    position: relative;
+    overflow: hidden;
+}
+
+.ecare-hero::before {
+    content: '';
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 50%;
+    top: -100px;
+    right: -80px;
+    pointer-events: none;
+}
+
+.ecare-hero-content {
+    text-align: center;
+}
+
+.ecare-hero-content h1 {
+    font-size: 26px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-bottom: 12px;
+    line-height: 1.3;
+    letter-spacing: -0.3px;
+}
+
+.ecare-hero-content p {
+    font-size: 14px;
+    color: #93C5FD;
+    max-width: 520px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.ecare-hero-search {
+    flex-shrink: 0;
+    width: 100%;
+    max-width: 680px;
+}
+
+/* ── AI Features Banner ── */
+.ai-features-banner {
+    padding: 28px 40px 10px;
+}
+
+.ai-features-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.ai-feature-card {
+    position: relative;
+    border-radius: 12px;
+    padding: 30px 28px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.ai-suggestion-card {
+    background: #1E3A5F;
+}
+
+.ai-explainer-card {
+    background: #0F2137;
+}
+
+.ai-card-glow {
+    position: absolute;
+    top: -40%;
+    right: -20%;
+    width: 60%;
+    height: 160%;
+    background: radial-gradient(ellipse, rgba(255, 255, 255, 0.05) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.ai-feature-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+}
+
+.ai-card-content {
+    position: relative;
+    z-index: 2;
+}
+
+.ai-card-icon {
+    width: 44px;
+    height: 44px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.ai-card-icon .material-symbols-outlined {
+    font-size: 24px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.ai-card-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.ai-badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #6EE7B7;
+    display: inline-block;
+    animation: aiBadgePulse 2s ease-in-out infinite;
+}
+
+.ai-explainer-badge .ai-badge-dot {
+    background: #67E8F9;
+}
+
+@keyframes aiBadgePulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50%       { opacity: 0.5; transform: scale(0.8); }
+}
+
+.ai-card-content h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.ai-card-content p {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.65);
+    line-height: 1.65;
+    margin-bottom: 16px;
+}
+
+.ai-card-features {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 16px;
+}
+
+.ai-card-feature-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ai-card-feature-item .material-symbols-outlined {
+    font-size: 15px;
+    color: #6EE7B7;
+    flex-shrink: 0;
+}
+
+.ai-explainer-card .ai-card-feature-item .material-symbols-outlined {
+    color: #67E8F9;
+}
+
+.ai-card-feature-item span {
+    font-size: 12px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.ai-card-disclaimer {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 16px;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.ai-card-disclaimer .material-symbols-outlined {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 1);
+    font-weight: bold;
+}
+
+.view-more-container {
+    margin-top: 32px;
+    text-align: center;
+    width: 100%;
+}
+
+.view-more-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #FFFFFF;
+    color: #1E3A5F;
+    border: 2px solid #1E3A5F;
+    border-radius: 10px;
+    padding: 12px 28px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 12px rgba(30, 58, 95, 0.1);
+}
+
+.view-more-btn:hover {
+    background: #1E3A5F;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(30, 58, 95, 0.2);
+}
+
+.view-more-btn .material-symbols-outlined {
+    font-size: 18px;
+    transition: transform 0.2s ease;
+}
+
+.view-more-btn:hover .material-symbols-outlined {
+    transform: translateX(4px);
+}
+
+/* ── Modal (Ported from Search Results) ── */
+.dsr-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    animation: fadeIn 0.15s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+.dsr-modal {
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    animation: slideUp 0.2s ease;
+}
+
+@keyframes slideUp {
+    from { transform: translateY(12px); opacity: 0; }
+    to   { transform: translateY(0);    opacity: 1; }
+}
+
+.dsr-modal-header {
+    padding: 20px 24px;
+    background: #F8FAFC;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.dsr-modal-header h3 {
+    margin: 0;
+    color: #1E3A5F;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.dsr-modal-close {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    color: #94A3B8;
+    transition: color 0.15s;
+    padding: 4px;
+}
+
+.dsr-modal-close:hover { color: #B91C1C; }
+
+.dsr-modal-body {
+    padding: 28px;
+    display: flex;
+    gap: 24px;
+}
+
+.dsr-modal-avatar {
+    width: 88px;
+    height: 88px;
+    border-radius: 14px;
+    background: #1E3A5F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.dsr-modal-avatar .material-symbols-outlined {
+    font-size: 44px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.dsr-modal-info { flex: 1; }
+
+.dsr-modal-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0F172A;
+    margin: 0 0 6px;
+}
+
+.dsr-modal-spec {
+    display: inline-block;
+    background: #DCFCE7;
+    color: #15803D;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 11px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.dsr-modal-details { display: flex; flex-direction: column; gap: 14px; }
+
+.dsr-modal-row { display: flex; flex-direction: column; gap: 4px; }
+
+.dsr-modal-row strong {
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #64748B;
+    letter-spacing: 0.8px;
+    font-weight: 600;
+}
+
+.dsr-modal-row span {
+    color: #1E293B;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.dsr-modal-fee {
+    color: #2563EB !important;
+    font-weight: 600 !important;
+    font-size: 15px !important;
+}
+
+.dsr-modal-footer {
+    padding: 20px 24px;
+    background: #F8FAFC;
+    border-top: 1px solid #F1F5F9;
+}
+
+.dsr-modal-book-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 14px;
+    background: #1E3A5F;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.dsr-modal-book-btn:hover {
+    background: #2D4E7A;
+    transform: translateY(-1px);
+}
+
+.ai-card-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.12);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    padding: 9px 18px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.15s;
+    font-family: 'Inter', sans-serif;
+}
+
+.ai-card-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.ai-card-btn .material-symbols-outlined {
+    font-size: 17px;
+}
+
+/* ── Doctors Section ── */
+.ecare-doctors-section {
+    padding: 40px 40px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ecare-doctors-section .section-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.ecare-doctors-section .section-header h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #0F172A;
+    margin-bottom: 8px;
+    letter-spacing: -0.2px;
+}
+
+.ecare-doctors-section .section-header p {
+    font-size: 13px;
+    color: #64748B;
+    max-width: 560px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.doctors-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* ── Doctor Card ── */
+.ecare-doctor-card {
+    background: #FFFFFF;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    overflow: hidden;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.ecare-doctor-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.doctor-card-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 20px;
+    background: #FFFFFF;
+    position: relative;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.doctor-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background: #1E3A5F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.doctor-avatar .material-symbols-outlined {
+    font-size: 26px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.doctor-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.doctor-info h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #0F172A;
+    margin-bottom: 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.doctor-specialty {
+    font-size: 12px;
+    color: #2563EB;
+    font-weight: 500;
+    margin-bottom: 2px;
+}
+
+.doctor-hospital {
+    font-size: 11px;
+    color: #94A3B8;
+}
+
+.availability-badge {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.availability-badge.available {
+    background: #DCFCE7;
+    color: #15803D;
+}
+
+.availability-badge.unavailable {
+    background: #FEE2E2;
+    color: #B91C1C;
+}
+
+.doctor-card-body {
+    padding: 16px 20px;
+    flex: 1;
+}
+
+.specialty-tag {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.specialty-tag.general    { background: #EFF6FF; color: #2563EB; }
+.specialty-tag.cardiology { background: #FEF2F2; color: #DC2626; }
+.specialty-tag.pediatric  { background: #F0FDF4; color: #16A34A; }
+.specialty-tag.dermatology{ background: #FFFBEB; color: #D97706; }
+.specialty-tag.gynecology { background: #FDF4FF; color: #9333EA; }
+.specialty-tag.neurology  { background: #F0F9FF; color: #0284C7; }
+
+.doctor-contact {
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.doctor-email,
+.doctor-phone {
+    font-size: 12px;
+    color: #94A3B8;
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.doctor-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    background: #F8FAFC;
+    border-top: 1px solid #F1F5F9;
+}
+
+.viewInfo-btn {
+    padding: 7px 16px;
+    background: #1E3A5F;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    transition: background 0.15s;
+}
+
+.viewInfo-btn:hover {
+    background: #2D4E7A;
+}
+
+/* ── States ── */
+.loading-message,
+.error-message,
+.no-doctors-message {
+    text-align: center;
+    padding: 40px 20px;
+    width: 100%;
+    font-size: 13px;
+    color: #64748B;
+}
+
+.error-message {
+    color: #B91C1C;
+}
+
+/* ── Footer ── */
+.ecare-footer {
+    background: #1E3A5F;
+    padding: 18px 40px;
+    text-align: center;
+}
+
+.ecare-footer p {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 12px;
+    margin: 0;
+}
+
+/* ── Support Button ── */
+.ecare-support-btn {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 48px;
+    height: 48px;
+    background: #2563EB;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 16px rgba(37, 99, 235, 0.4);
+    cursor: pointer;
+    z-index: 1000;
+    transition: background 0.15s, transform 0.15s;
+}
+
+.ecare-support-btn:hover {
+    background: #1D4ED8;
+    transform: translateY(-2px);
+}
+
+.ecare-support-btn .material-symbols-outlined {
+    font-size: 24px;
+    color: white;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+    .doctors-grid { grid-template-columns: repeat(2, 1fr); }
+    .ai-features-container { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+    .ecare-hero { padding: 36px 24px; }
+    .ecare-hero-content h1 { font-size: 20px; }
+    .ai-features-banner { padding: 20px 20px 10px; }
+    .ai-features-container { grid-template-columns: 1fr; }
+    .ecare-doctors-section { padding: 28px 20px 36px; }
+    .doctors-grid { grid-template-columns: 1fr; }
+    .ecare-footer { padding: 16px 20px; }
+}
+
+@media (max-width: 480px) {
+    .ecare-hero-content h1 { font-size: 18px; }
+    .ecare-support-btn { bottom: 20px; right: 20px; width: 44px; height: 44px; }
+}
